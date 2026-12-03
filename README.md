@@ -10,5 +10,5 @@ I also use Bazzite on my gaming PC (btw) and Fedora on my laptop (btw) as Window
 
 Current Projects
 ----------------
-- **[Hex Viewer - Soon to be Editor](https://github.com/ibdiab/hex-viewer)** - A CLI-based hex viewer and editor
+- **[Hex Viewer - Soon to be Editor](https://github.com/ibdiab/hex-viewer)** - A CLI-based hex viewer
 - **[Linux Journey](https://github.com/ibdiab/my-linux-journey-btw)** - Documentation of my Linux journey and advice for newcomers
